@@ -1,0 +1,3 @@
+model,accuracy,precision,recall,f1,ap
+behavior_only,0.736,0.435,0.625,0.513,0.59
+behavior_plus_graph,0.944,0.8,1.0,0.889,0.9
