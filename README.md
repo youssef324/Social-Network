@@ -1,23 +1,34 @@
 # 🕸️ Graph-Based Detection of Suspicious Accounts
 
-<p align="center">
-<img src="[https://img.shields.io/badge/Alexandria_National_University-Cybersecurity-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Alexandria_National_University-Cybersecurity-8A2BE2?style=for-the-badge)" /> 
-<img src="[https://img.shields.io/badge/Social_Network_Computing-Academic_Project-0D9488?style=for-the-badge](https://img.shields.io/badge/Social_Network_Computing-Academic_Project-0D9488?style=for-the-badge)" />
-<img src="[https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-<img src="[https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge](https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge)" />
-</p>
+\<div align="center">
 
-<p align="center">
-&#x20; \<b>Detecting coordinated abuse through graph theory, network analysis, machine learning, and Node2Vec embeddings.\</b>
-</p>
+&#x20; \<img src="[https://img.shields.io/badge/Alexandria_National_University-Cybersecurity-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Alexandria_National_University-Cybersecurity-8A2BE2?style=for-the-badge)" alt="Alexandria National University" />
+&#x20; \<img src="[https://img.shields.io/badge/Social_Network_Computing-Academic_Project-0D9488?style=for-the-badge](https://img.shields.io/badge/Social_Network_Computing-Academic_Project-0D9488?style=for-the-badge)" alt="Social Network Computing" />
+&#x20; \<img src="[https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python 3.10+" />
+&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge](https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge)" alt="Completed" />
 
-<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,jupyter,github](https://skillicons.dev/icons?i=python,jupyter,github)" />
-</p>
+\<br />\<br />
+
+&#x20; \<h3>Detecting coordinated abuse through graph theory, network analysis, machine learning, and Node2Vec embeddings.\</h3>
+
+&#x20; \<br />
+
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,jupyter,github](https://skillicons.dev/icons?i=python,jupyter,github)" alt="Technology Stack" />
+
+\<br />\<br />
+
+&#x20; \<a href="[https://github.com/youssef324/Social-Network](https://github.com/youssef324/Social-Network)">
+&#x20;   \<img src="[https://img.shields.io/badge/VIEW_PROJECT-GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/VIEW_PROJECT-GitHub-181717?style=for-the-badge\&logo=github)" alt="View Project" />
+&#x20; \</a>
+
+\</div>
 
 ---
 
 ## 📌 Table of Contents
+
+\<details open>
+\<summary>\<b>Explore Project Sections\</b>\</summary>
 
 - [Overview](#-overview)
 - [Key Objectives](#-key-objectives)
@@ -31,6 +42,9 @@
 - [Gephi Visualization](#-gephi-visualization-workflow)
 - [Scope & Limitations](#-scope--limitations)
 - [Team Contributions](#-team-contributions)
+- [Technology Stack](#-technology-stack)
+
+\</details>
 
 ---
 
@@ -38,20 +52,49 @@
 
 Social platforms face increasingly sophisticated coordinated abuse, where suspicious accounts can appear completely normal when examined individually.
 
-This project explores whether **network structure and graph-based intelligence** can improve suspicious account detection beyond traditional behavioral analysis.
+This project investigates whether **structural network signals**, combined with traditional behavioral analysis, can improve the detection of suspicious accounts.
 
-By combining graph theory, machine learning, network visualization, and learned node representations, we investigate how relationships between accounts reveal patterns that individual behavioral features might miss.
+By combining graph theory, machine learning, network visualization, and learned node representations, we explore how relationships between accounts can reveal patterns that individual behavioral features might miss.
 
 ### 🎯 Key Objectives
 
-| #  | Objective                  | Description                                                              |
-| -- | -------------------------- | ------------------------------------------------------------------------ |
-| 01 | 🕸️ Graph Construction     | Build directed weighted and undirected weighted interaction graphs.      |
-| 02 | 📊 Network Analysis        | Analyze graph properties, centrality, connectivity, and communities.     |
-| 03 | 🤖 Baseline Classification | Train a Logistic Regression model using behavioral features only.        |
-| 04 | 🧠 Graph Intelligence      | Enhance detection using graph metrics and Node2Vec embeddings.           |
-| 05 | 🔬 Model Evaluation        | Compare performance using classification metrics and confusion matrices. |
-| 06 | 🚨 Error Investigation     | Identify misclassified accounts for further human investigation.         |
+\<table>
+\<tr>
+\<th width="10%">#\</th>
+\<th width="25%">Objective\</th>
+\<th>Description\</th>
+\</tr>
+\<tr>
+\<td>01\</td>
+\<td>🕸️ Graph Construction\</td>
+\<td>Build directed weighted and undirected weighted interaction graphs and inspect adjacency matrices.\</td>
+\</tr>
+\<tr>
+\<td>02\</td>
+\<td>📊 Network Analysis\</td>
+\<td>Analyze graph properties, centrality, connectivity, and Louvain communities.\</td>
+\</tr>
+\<tr>
+\<td>03\</td>
+\<td>🤖 Baseline Classification\</td>
+\<td>Train a Logistic Regression model using behavioral features only.\</td>
+\</tr>
+\<tr>
+\<td>04\</td>
+\<td>🧠 Graph Intelligence\</td>
+\<td>Enhance detection using computed graph metrics and Node2Vec embeddings.\</td>
+\</tr>
+\<tr>
+\<td>05\</td>
+\<td>🔬 Model Evaluation\</td>
+\<td>Compare performance using classification metrics and confusion matrices.\</td>
+\</tr>
+\<tr>
+\<td>06\</td>
+\<td>🚨 Error Investigation\</td>
+\<td>Investigate misclassified accounts for further human review.\</td>
+\</tr>
+\</table>
 
 ---
 
@@ -97,32 +140,28 @@ Social-Network/
 
 ### Dataset Overview
 
-| Dataset                    | Description                    |      Records |
-| -------------------------- | ------------------------------ | -----------: |
-| `S7_Account_Nodes.csv`     | Account attributes and labels  | 240 accounts |
-| `S7_Interaction_Edges.csv` | Directed weighted interactions |  1,659 edges |
+\<div align="center">
 
-### Account Distribution
+| Dataset                    | Description                    |          Records |
+| :------------------------- | :----------------------------- | ---------------: |
+| `S7_Account_Nodes.csv`     | Account attributes and labels  | **240 accounts** |
+| `S7_Interaction_Edges.csv` | Directed weighted interactions |  **1,659 edges** |
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Normal_Accounts-188-22C55E?style=for-the-badge](https://img.shields.io/badge/Normal_Accounts-188-22C55E?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Abuse_Accounts-52-EF4444?style=for-the-badge](https://img.shields.io/badge/Abuse_Accounts-52-EF4444?style=for-the-badge)" />
-\</p>
+\<br />
 
-The dataset contains:
+\<img src="[https://img.shields.io/badge/Normal_Accounts-188-22C55E?style=for-the-badge](https://img.shields.io/badge/Normal_Accounts-188-22C55E?style=for-the-badge)" alt="188 Normal Accounts" />
+\<img src="[https://img.shields.io/badge/Abuse_Accounts-52-EF4444?style=for-the-badge](https://img.shields.io/badge/Abuse_Accounts-52-EF4444?style=for-the-badge)" alt="52 Abuse Accounts" />
 
-- **188 Normal Accounts**
-- **52 Abuse Accounts**
-- **1,659 Directed Interactions**
+\</div>
 
 ### 🧩 Features Used
 
-| Feature Category    | Count | Description                          |
-| ------------------- | ----: | ------------------------------------ |
-| Behavioral Features |     6 | Individual account activity patterns |
-| Graph Features      |     5 | Structural network characteristics   |
-| Node2Vec Embeddings |    32 | Learned network representations      |
-| Target Variable     |     1 | Confirmed abuse classification       |
+| Feature Category    |  Count | Description                          |
+| :------------------ | -----: | :----------------------------------- |
+| Behavioral Features |  **6** | Individual account activity patterns |
+| Graph Features      |  **5** | Structural network characteristics   |
+| Node2Vec Embeddings | **32** | Learned network representations      |
+| Target Variable     |  **1** | Confirmed abuse classification       |
 
 **Behavioral Features (6)**
 
@@ -226,7 +265,7 @@ The resulting network is exported as a `.gexf` file for further exploration in G
 All models use the same stratified 70/30 train-test split.
 
 | Dataset        |  Normal |  Abuse |   Total |
-| -------------- | ------: | -----: | ------: |
+| :------------- | ------: | -----: | ------: |
 | Training (70%) |     132 |     36 |     168 |
 | Testing (30%)  |      56 |     16 |      72 |
 | **Total**      | **188** | **52** | **240** |
@@ -245,7 +284,7 @@ LogisticRegression(
 **Node2Vec Configuration**
 
 | Parameter            |                     Value |
-| -------------------- | ------------------------: |
+| :------------------- | ------------------------: |
 | Graph                | Undirected Weighted Graph |
 | p                    |                       1.0 |
 | q                    |                       2.0 |
@@ -276,15 +315,15 @@ Misclassified accounts are also investigated to understand where behavioral and 
 
 The three models were evaluated using the same held-out test set of **72 accounts (56 Normal, 16 Abuse).**
 
-### Performance Comparison
+### 📊 Performance Comparison
 
 | Model                |  Accuracy | Precision |   Recall |  F1 Score |        AP |
-| -------------------- | --------: | --------: | -------: | --------: | --------: |
+| :------------------- | --------: | --------: | -------: | --------: | --------: |
 | Behavioral Only      |     81.9% |     61.5% |    50.0% |     55.2% |     57.8% |
 | **Behavior + Graph** | **97.2%** | **88.9%** | **100%** | **94.1%** | **92.7%** |
 | Behavior + Node2Vec  |     93.1% |     76.2% | **100%** |     86.5% |     84.7% |
 
-### 📊 Model Performance
+### 📈 Accuracy Visualization
 
 ```mermaid
 xychart-beta
@@ -296,23 +335,30 @@ xychart-beta
 
 ### 🥇 Best Performing Model
 
-\<details>
-\<summary>\<b>Behavior + Graph — Confusion Matrix\</b>\</summary>
+\<div align="center">
+
+\<img src="[https://img.shields.io/badge/BEST_MODEL-Behavior\_%2B_Graph-22C55E?style=for-the-badge](https://img.shields.io/badge/BEST_MODEL-Behavior_%2B_Graph-22C55E?style=for-the-badge)" alt="Best Model: Behavior Plus Graph" />
+
+\<h2>97.2% Accuracy\</h2>
+
+\</div>
+
+**Behavior + Graph — Confusion Matrix**
 
 |               | Predicted Normal | Predicted Abuse |
-| ------------- | ---------------: | --------------: |
+| :------------ | ---------------: | --------------: |
 | Actual Normal |          54 (TN) |          2 (FP) |
 | Actual Abuse  |           0 (FN) |         16 (TP) |
 
-**Results:**
+**Performance Metrics**
 
-- Accuracy: 97.2%
-- Precision: 88.9%
-- Recall: 100%
-- F1 Score: 94.1%
-- Average Precision: 92.7%
-
-\</details>
+| Metric            |    Result |
+| :---------------- | --------: |
+| Accuracy          | **97.2%** |
+| Precision         | **88.9%** |
+| Recall            |  **100%** |
+| F1 Score          | **94.1%** |
+| Average Precision | **92.7%** |
 
 ### 💡 Key Findings
 
@@ -325,7 +371,7 @@ The `behavior_plus_graph` model achieved the strongest overall results:
 - Achieved a 94.1% F1 Score.
 - Outperformed both alternative approaches across the reported overall metrics.
 
-**Conclusion:** Relationships between accounts provide valuable information that individual behavioral signals may fail to capture.
+> **Conclusion:** Relationships between accounts provide valuable information that individual behavioral signals may fail to capture.
 
 > ⚠️ These results are specific to the simulated dataset and experimental setup. They should not be interpreted as evidence of equivalent performance on real-world social platforms.
 
@@ -340,12 +386,12 @@ The investigation focuses on two misclassified accounts from the behavioral-only
 ### ❌ False Negative — ACC-170
 
 | Attribute         | Value      |
-| ----------------- | ---------- |
+| :---------------- | :--------- |
 | Actual Label      | Abuse (1)  |
 | Predicted Label   | Normal (0) |
 | Abuse Probability | 0.207      |
 
-**Investigation:**
+**Investigation**
 
 The behavioral-only model failed to identify this account.
 
@@ -355,7 +401,7 @@ Possible explanation:
 - Coordinated behavior that is not obvious from individual account statistics.
 - Network relationships that provide additional context.
 
-**Recommended Human Review:**
+**Recommended Human Review**
 
 - Interaction timing
 - Shared URLs
@@ -364,21 +410,21 @@ Possible explanation:
 ### ⚠️ False Positive — ACC-214
 
 | Attribute         | Value      |
-| ----------------- | ---------- |
+| :---------------- | :--------- |
 | Actual Label      | Normal (0) |
 | Predicted Label   | Abuse (1)  |
 | Abuse Probability | 0.955      |
 
-**Observed Behavioral Signals:**
+**Observed Behavioral Signals**
 
 - `follow_burst_7d`: 23
 - `night_activity_ratio`: 0.375
 
-**Investigation:**
+**Investigation**
 
 Legitimate accounts with unusually high activity can resemble suspicious accounts when evaluated using behavioral features alone.
 
-**Recommended Human Review:**
+**Recommended Human Review**
 
 - URL content
 - Follow timing
@@ -445,7 +491,7 @@ Gephi is used to explore the network visually and identify structural patterns t
 4. Apply the following visualization settings.
 
 | Gephi Component | Configuration                    |
-| --------------- | -------------------------------- |
+| :-------------- | :------------------------------- |
 | Layout          | ForceAtlas2                      |
 | Node Color      | Partition → `detected_community` |
 | Node Size       | Ranking → `pagerank`             |
@@ -465,17 +511,17 @@ Gephi is used to explore the network visually and identify structural patterns t
 
 Although the results demonstrate the value of graph-based detection, several limitations should be considered.
 
-**1. Simulated Dataset**
+### 1. Simulated Dataset
 
 The project uses a relatively small simulated dataset containing 240 accounts and 1,659 interactions.
 
-**2. Transductive Assumption**
+### 2. Transductive Assumption
 
 Graph metrics and Node2Vec embeddings are computed using the observed network topology containing both training and testing nodes.
 
 This means the experiment follows a transductive setup rather than a fully isolated inductive evaluation.
 
-**3. Course Scope**
+### 3. Course Scope
 
 The implementation follows the required course scope (Sections 1–8).
 
@@ -485,7 +531,7 @@ The following topics are outside the project scope:
 - GraphSAGE
 - Adversarial graph attacks
 
-**4. Real-World Deployment**
+### 4. Real-World Deployment
 
 The experimental results require further validation using larger, real-world datasets before practical deployment.
 
@@ -509,12 +555,10 @@ The work covers:
 
 ## 🛠️ Technology Stack
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,jupyter,github](https://skillicons.dev/icons?i=python,jupyter,github)" />
-\</p>
+\<div align="center">
 
 | Technology        | Purpose                              |
-| ----------------- | ------------------------------------ |
+| :---------------- | :----------------------------------- |
 | Python            | Core implementation                  |
 | Pandas & NumPy    | Data processing                      |
 | NetworkX          | Graph construction and analysis      |
@@ -525,6 +569,24 @@ The work covers:
 | Gephi             | Interactive network visualization    |
 | Jupyter Notebook  | Experimentation and documentation    |
 
+\</div>
+
 ---
 
-\<p align="center">   \<b>Built with Python, Graph Theory & Machine Learning.\</b>   \<br/>   \<sub>Alexandria National University · Social Network Computing · Cybersecurity\</sub>   \<br/>\<br/>   \<a href="[https://github.com/youssef324/Social-Network](https://github.com/youssef324/Social-Network)">     \<img src="[https://img.shields.io/badge/Explore_Repository-GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/Explore_Repository-GitHub-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
+\<div align="center">
+
+### 🚀 Built with Python, Graph Theory & Machine Learning
+
+**Alexandria National University**
+
+Social Network Computing · Cybersecurity
+
+\<br />
+
+\<a href="[https://github.com/youssef324/Social-Network](https://github.com/youssef324/Social-Network)">   \<img src="[https://img.shields.io/badge/EXPLORE_THE_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_THE_REPOSITORY-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Explore Repository" /> \</a>
+
+\<br />\<br />
+
+\<sub>Academic Project · Social Network Computing\</sub>
+
+\</div>
