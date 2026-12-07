@@ -66,12 +66,11 @@ This project investigates whether structural network signals, combined with trad
 Social-Network/
 │
 ├── 📓 SNC_Assignment.ipynb          # Main runnable Jupyter Notebook (Sections 0–6)
-├── 📄 SNC_Assignment.pdf            # Official assignment brief & deliverables
-├── 📁 S7_Account_Nodes.csv          # Account attributes and classification labels
-├── 📁 S7_Interaction_Edges.csv      # Directed weighted interaction records
 ├── 📊 S7_Model_Comparison.csv       # Supplied reference benchmark (not used for training)
 ├── 📖 README.md                     # Project documentation
-│
+│└── 📁 DATA/
+    ├── 📁 S7_Account_Nodes.csv          # Account attributes and classification labels
+    ├── 📁 S7_Interaction_Edges.csv      # Directed weighted interaction records
 └── 📁 snc_outputs/
     ├── S7_Gephi.gexf
     ├── network_summary.csv
