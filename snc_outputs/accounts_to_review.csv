@@ -1,0 +1,3 @@
+Id,actual,predicted,abuse_probability,error_type,account_age_days,posts_per_day,repeated_url_ratio,night_activity_ratio,follow_burst_7d,auth_failures_7d,in_degree,out_degree,local_clustering,pagerank,reciprocity
+ACC-170,1,0,0.20729995818203495,False negative,388,11,0.29,0.194,13,2,9,20,0.04064039408866995,0.002894938999196677,0.0
+ACC-214,0,1,0.9546223552389722,False positive,144,8,0.093,0.375,23,2,10,6,0.029166666666666667,0.00888954679433629,0.0
