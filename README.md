@@ -1,10 +1,10 @@
 # 🕸️ Graph-Based Detection of Suspicious Accounts
 
 <p align="center">
-&#x20; <img src="[https://img.shields.io/badge/Alexandria_National_University-Cybersecurity-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Alexandria_National_University-Cybersecurity-8A2BE2?style=for-the-badge)" />
-&#x20; <img src="[https://img.shields.io/badge/Social_Network_Computing-Academic_Project-0D9488?style=for-the-badge](https://img.shields.io/badge/Social_Network_Computing-Academic_Project-0D9488?style=for-the-badge)" />
-&#x20; <img src="[https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; <img src="[https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge](https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge)" />
+<img src="[https://img.shields.io/badge/Alexandria_National_University-Cybersecurity-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Alexandria_National_University-Cybersecurity-8A2BE2?style=for-the-badge)" /> 
+<img src="[https://img.shields.io/badge/Social_Network_Computing-Academic_Project-0D9488?style=for-the-badge](https://img.shields.io/badge/Social_Network_Computing-Academic_Project-0D9488?style=for-the-badge)" />
+<img src="[https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
+<img src="[https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge](https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge)" />
 </p>
 
 <p align="center">
