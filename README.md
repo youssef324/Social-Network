@@ -1,50 +1,42 @@
 # 🕸️ Graph-Based Detection of Suspicious Accounts
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://img.shields.io/badge/Alexandria_National_University-Cybersecurity-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Alexandria_National_University-Cybersecurity-8A2BE2?style=for-the-badge)" alt="Alexandria National University" />
-\<img src="[https://img.shields.io/badge/Social_Network_Computing-Academic_Project-0D9488?style=for-the-badge](https://img.shields.io/badge/Social_Network_Computing-Academic_Project-0D9488?style=for-the-badge)" alt="Social Network Computing" />
-\<img src="[https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python 3.10+" />
-\<img src="[https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge](https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge)" alt="Completed" />
+![Alexandria National University](https://img.shields.io/badge/Alexandria_National_University-Cybersecurity-8A2BE2?style=for-the-badge)
+![Social Network Computing](https://img.shields.io/badge/Social_Network_Computing-Academic_Project-0D9488?style=for-the-badge)
+![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge)
 
-\<br />\<br />
+### Detecting coordinated abuse through graph theory, network analysis, machine learning, and Node2Vec embeddings.
 
-\<h3>Detecting coordinated abuse through graph theory, network analysis, machine learning, and Node2Vec embeddings.\</h3>
+![Technology Stack](https://skillicons.dev/icons?i=python,jupyter,github)
 
-\<br />
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/youssef324/Social-Network)
 
-\<img src="[https://skillicons.dev/icons?i=python,jupyter,github](https://skillicons.dev/icons?i=python,jupyter,github)" alt="Technology Stack" />
-
-\<br />\<br />
-
-\<a href="[https://github.com/youssef324/Social-Network](https://github.com/youssef324/Social-Network)">
-&#x20; \<img src="[https://img.shields.io/badge/VIEW_PROJECT-GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/VIEW_PROJECT-GitHub-181717?style=for-the-badge\&logo=github)" alt="View Project" />
-\</a>
-
-\</div>
+</div>
 
 ---
 
 ## 📌 Table of Contents
 
-\<details open>
-\<summary>\<b>Explore Project Sections\</b>\</summary>
+<details open>
+<summary><b>Explore Project Sections</b></summary>
 
 - [Overview](#-overview)
 - [Key Objectives](#-key-objectives)
 - [Repository Structure](#-repository-structure)
 - [Dataset](#-dataset)
-- [Features & Engineering](#-features--engineering)
+- [Features & Engineering](#-features-used)
 - [Methodology & Pipeline](#-methodology--pipeline)
 - [Model Results](#-model-results)
 - [Error Investigation](#-error-investigation)
 - [Getting Started](#-getting-started)
 - [Gephi Visualization](#-gephi-visualization-workflow)
-- [Scope & Limitations](#-scope--limitations)
+- [Scope & Limitations](#️-scope--limitations)
 - [Team Contributions](#-team-contributions)
-- [Technology Stack](#-technology-stack)
+- [Technology Stack](#️-technology-stack)
 
-\</details>
+</details>
 
 ---
 
@@ -52,49 +44,20 @@
 
 Social platforms face increasingly sophisticated coordinated abuse, where suspicious accounts can appear completely normal when examined individually.
 
-This project investigates whether **structural network signals**, combined with traditional behavioral analysis, can improve the detection of suspicious accounts.
+This project investigates whether structural network signals, combined with traditional behavioral analysis, can improve the detection of suspicious accounts. By combining graph theory, machine learning, network visualization, and learned node representations, we explore how relationships between accounts can reveal patterns that individual behavioral features might miss.
 
-By combining graph theory, machine learning, network visualization, and learned node representations, we explore how relationships between accounts can reveal patterns that individual behavioral features might miss.
+---
 
-### 🎯 Key Objectives
+## 🎯 Key Objectives
 
-\<table>
-\<tr>
-\<th width="10%">#\</th>
-\<th width="25%">Objective\</th>
-\<th>Description\</th>
-\</tr>
-\<tr>
-\<td>01\</td>
-\<td>🕸️ Graph Construction\</td>
-\<td>Build directed weighted and undirected weighted interaction graphs and inspect adjacency matrices.\</td>
-\</tr>
-\<tr>
-\<td>02\</td>
-\<td>📊 Network Analysis\</td>
-\<td>Analyze graph properties, centrality, connectivity, and Louvain communities.\</td>
-\</tr>
-\<tr>
-\<td>03\</td>
-\<td>🤖 Baseline Classification\</td>
-\<td>Train a Logistic Regression model using behavioral features only.\</td>
-\</tr>
-\<tr>
-\<td>04\</td>
-\<td>🧠 Graph Intelligence\</td>
-\<td>Enhance detection using computed graph metrics and Node2Vec embeddings.\</td>
-\</tr>
-\<tr>
-\<td>05\</td>
-\<td>🔬 Model Evaluation\</td>
-\<td>Compare performance using classification metrics and confusion matrices.\</td>
-\</tr>
-\<tr>
-\<td>06\</td>
-\<td>🚨 Error Investigation\</td>
-\<td>Investigate misclassified accounts for further human review.\</td>
-\</tr>
-\</table>
+| # | Objective | Description |
+| :---: | :--- | :--- |
+| **01** | 🕸️ **Graph Construction** | Build directed weighted and undirected weighted interaction graphs and inspect adjacency matrices. |
+| **02** | 📊 **Network Analysis** | Analyze graph properties, centrality, connectivity, and Louvain communities. |
+| **03** | 🤖 **Baseline Classification** | Train a Logistic Regression model using behavioral features only. |
+| **04** | 🧠 **Graph Intelligence** | Enhance detection using computed graph metrics and Node2Vec embeddings. |
+| **05** | 🔬 **Model Evaluation** | Compare performance using classification metrics and confusion matrices. |
+| **06** | 🚨 **Error Investigation** | Investigate misclassified accounts for further human review. |
 
 ---
 
@@ -103,23 +66,12 @@ By combining graph theory, machine learning, network visualization, and learned 
 ```text
 Social-Network/
 │
-├── 📓 SNC_Assignment.ipynb
-│   └── Main runnable Jupyter Notebook (Sections 0–6)
-│
-├── 📄 SNC_Assignment.pdf
-│   └── Official assignment brief & deliverables
-│
-├── 📁 S7_Account_Nodes.csv
-│   └── Account attributes and classification labels
-│
-├── 📁 S7_Interaction_Edges.csv
-│   └── Directed weighted interaction records
-│
-├── 📊 S7_Model_Comparison.csv
-│   └── Supplied reference benchmark (not used for training)
-│
-├── 📖 README.md
-│   └── Project documentation
+├── 📓 SNC_Assignment.ipynb          # Main runnable Jupyter Notebook (Sections 0–6)
+├── 📄 SNC_Assignment.pdf            # Official assignment brief & deliverables
+├── 📁 S7_Account_Nodes.csv          # Account attributes and classification labels
+├── 📁 S7_Interaction_Edges.csv      # Directed weighted interaction records
+├── 📊 S7_Model_Comparison.csv       # Supplied reference benchmark (not used for training)
+├── 📖 README.md                     # Project documentation
 │
 └── 📁 snc_outputs/
     ├── S7_Gephi.gexf
@@ -130,7 +82,6 @@ Social-Network/
     ├── communities_preview.png
     ├── model_comparison.png
     └── *_confusion.png
-```
 
 ---
 
