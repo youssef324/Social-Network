@@ -8,7 +8,7 @@ An academic exploration of **network science, behavioral signals, and machine le
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org/)
-[![Course](https://img.shields.io/badge/Social_Network_Computing-Cybersecurity-7C3AED?style=for-the-badge)](https://www.anu.edu.eg/)
+[![Course](https://img.shields.io/badge/Social_Network_Computing-Cybersecurity-7C3AED?style=for-the-badge)](https://www.anu.edu.eg/) <br/>
 [📓 Open the notebook](SNC_Assignment.ipynb) · [🌐 Explore in Gephi Lite](https://lite.gephi.org/v1.1.2/?file=https://raw.githubusercontent.com/youssef324/Social-Network/main/snc_outputs/S7_Gephi.gexf) · [📂 Browse the repository](https://github.com/youssef324/Social-Network)
 
 </div>
