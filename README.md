@@ -505,38 +505,39 @@ The work covers:
 
 ## 🛠️ Technology Stack
 
-\<div align="center">
+<div align="center">
 
-| Technology        | Purpose                              |
-| :---------------- | :----------------------------------- |
-| Python            | Core implementation                  |
-| Pandas & NumPy    | Data processing                      |
-| NetworkX          | Graph construction and analysis      |
-| Scikit-learn      | Machine learning and evaluation      |
-| Gensim / Word2Vec | Node2Vec embedding training          |
-| PyTorch           | Alternative embedding implementation |
-| Matplotlib        | Data visualization                   |
-| Gephi             | Interactive network visualization    |
-| Jupyter Notebook  | Experimentation and documentation    |
+| Technology | Purpose |
+| :--- | :--- |
+| **Python** | Core implementation |
+| **Pandas & NumPy** | Data processing |
+| **NetworkX** | Graph construction and analysis |
+| **Scikit-learn** | Machine learning and evaluation |
+| **Gensim / Word2Vec** | Node2Vec embedding training |
+| **PyTorch** | Alternative embedding implementation |
+| **Matplotlib** | Data visualization |
+| **Gephi** | Interactive network visualization |
+| **Jupyter Notebook** | Experimentation and documentation |
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-### 🚀 Built with Python, Graph Theory & Machine Learning
+## 🚀 Built with Python, Graph Theory & Machine Learning
 
-**Alexandria National University**
-
+**Alexandria National University**  
 Social Network Computing · Cybersecurity
 
-\<br />
+<br />
 
-\<a href="[https://github.com/youssef324/Social-Network](https://github.com/youssef324/Social-Network)">   \<img src="[https://img.shields.io/badge/EXPLORE_THE_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_THE_REPOSITORY-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Explore Repository" /> \</a>
+<a href="https://github.com/youssef324/Social-Network">
+  <img src="https://img.shields.io/badge/EXPLORE_THE_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repository" />
+</a>
 
-\<br />\<br />
+<br /><br />
 
-\<sub>Academic Project · Social Network Computing\</sub>
+<sub>Academic Project · Social Network Computing</sub>
 
-\</div>
+</div>
