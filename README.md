@@ -2,24 +2,24 @@
 
 \<div align="center">
 
-&#x20; \<img src="[https://img.shields.io/badge/Alexandria_National_University-Cybersecurity-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Alexandria_National_University-Cybersecurity-8A2BE2?style=for-the-badge)" alt="Alexandria National University" />
-&#x20; \<img src="[https://img.shields.io/badge/Social_Network_Computing-Academic_Project-0D9488?style=for-the-badge](https://img.shields.io/badge/Social_Network_Computing-Academic_Project-0D9488?style=for-the-badge)" alt="Social Network Computing" />
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python 3.10+" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge](https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge)" alt="Completed" />
+\<img src="[https://img.shields.io/badge/Alexandria_National_University-Cybersecurity-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Alexandria_National_University-Cybersecurity-8A2BE2?style=for-the-badge)" alt="Alexandria National University" />
+\<img src="[https://img.shields.io/badge/Social_Network_Computing-Academic_Project-0D9488?style=for-the-badge](https://img.shields.io/badge/Social_Network_Computing-Academic_Project-0D9488?style=for-the-badge)" alt="Social Network Computing" />
+\<img src="[https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python 3.10+" />
+\<img src="[https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge](https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge)" alt="Completed" />
 
 \<br />\<br />
 
-&#x20; \<h3>Detecting coordinated abuse through graph theory, network analysis, machine learning, and Node2Vec embeddings.\</h3>
+\<h3>Detecting coordinated abuse through graph theory, network analysis, machine learning, and Node2Vec embeddings.\</h3>
 
-&#x20; \<br />
+\<br />
 
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,jupyter,github](https://skillicons.dev/icons?i=python,jupyter,github)" alt="Technology Stack" />
+\<img src="[https://skillicons.dev/icons?i=python,jupyter,github](https://skillicons.dev/icons?i=python,jupyter,github)" alt="Technology Stack" />
 
 \<br />\<br />
 
-&#x20; \<a href="[https://github.com/youssef324/Social-Network](https://github.com/youssef324/Social-Network)">
-&#x20;   \<img src="[https://img.shields.io/badge/VIEW_PROJECT-GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/VIEW_PROJECT-GitHub-181717?style=for-the-badge\&logo=github)" alt="View Project" />
-&#x20; \</a>
+\<a href="[https://github.com/youssef324/Social-Network](https://github.com/youssef324/Social-Network)">
+&#x20; \<img src="[https://img.shields.io/badge/VIEW_PROJECT-GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/VIEW_PROJECT-GitHub-181717?style=for-the-badge\&logo=github)" alt="View Project" />
+\</a>
 
 \</div>
 
@@ -395,7 +395,7 @@ The investigation focuses on two misclassified accounts from the behavioral-only
 
 The behavioral-only model failed to identify this account.
 
-Possible explanation:
+Possible explanations:
 
 - Low-volume suspicious activity.
 - Coordinated behavior that is not obvious from individual account statistics.
