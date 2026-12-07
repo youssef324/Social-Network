@@ -83,7 +83,7 @@ Social-Network/
     ├── model_comparison.png
     └── *_confusion.png
 
----
+```
 
 ## 📂 Dataset
 
@@ -91,20 +91,19 @@ Social-Network/
 
 ### Dataset Overview
 
-\<div align="center">
+<div align="center">
 
-| Dataset                    | Description                    |          Records |
-| :------------------------- | :----------------------------- | ---------------: |
-| `S7_Account_Nodes.csv`     | Account attributes and labels  | **240 accounts** |
-| `S7_Interaction_Edges.csv` | Directed weighted interactions |  **1,659 edges** |
+| Dataset | Description | Records |
+| :--- | :--- | ---: |
+| `S7_Account_Nodes.csv` | Account attributes and labels | **240 accounts** |
+| `S7_Interaction_Edges.csv` | Directed weighted interactions | **1,659 edges** |
 
-\<br />
+<br />
 
-\<img src="[https://img.shields.io/badge/Normal_Accounts-188-22C55E?style=for-the-badge](https://img.shields.io/badge/Normal_Accounts-188-22C55E?style=for-the-badge)" alt="188 Normal Accounts" />
-\<img src="[https://img.shields.io/badge/Abuse_Accounts-52-EF4444?style=for-the-badge](https://img.shields.io/badge/Abuse_Accounts-52-EF4444?style=for-the-badge)" alt="52 Abuse Accounts" />
+<img src="https://img.shields.io/badge/Normal_Accounts-188-22C55E?style=for-the-badge" alt="188 Normal Accounts" />
+<img src="https://img.shields.io/badge/Abuse_Accounts-52-EF4444?style=for-the-badge" alt="52 Abuse Accounts" />
 
-\</div>
-
+</div>
 ### 🧩 Features Used
 
 | Feature Category    |  Count | Description                          |
