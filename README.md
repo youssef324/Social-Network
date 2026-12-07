@@ -3,9 +3,8 @@
 <div align="center">
 
 ![Alexandria National University](https://img.shields.io/badge/Alexandria_National_University-Cybersecurity-8A2BE2?style=for-the-badge)
-![Social Network Computing](https://img.shields.io/badge/Social_Network_Computing-Academic_Project-0D9488?style=for-the-badge)
+![Social Network Computing](https://img.shields.io/badge/Social_Network_Computing-Academic_Assignmnent-0D9488?style=for-the-badge)
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge)
 
 ### Detecting coordinated abuse through graph theory, network analysis, machine learning, and Node2Vec embeddings.
 
