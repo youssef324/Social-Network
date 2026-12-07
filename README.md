@@ -430,12 +430,14 @@ Run all notebook cells sequentially, from Section 0 through Section 6.
 
 ## 🌐 Gephi Visualization Workflow
 
+[![Open in Gephi Lite](https://img.shields.io/badge/Open_in-Gephi_Lite_v1.1.2-orange?style=for-the-badge)](https://lite.gephi.org/v1.1.2/?file=https://raw.githubusercontent.com/youssef324/Social-Network/main/snc_outputs/S7_Gephi.gexf)
+
 Gephi is used to explore the network visually and identify structural patterns that may not be obvious from numerical metrics alone.
 
 ### Visualization Steps
 
-1. Run **Section 2.1** in the Jupyter Notebook.
-2. Open Gephi.
+1. Run **Section 2.1** in the Jupyter Notebook (or open the pre-generated graph directly in **[Gephi Lite](https://lite.gephi.org/v1.1.2/?file=https://raw.githubusercontent.com/youssef324/Social-Network/main/snc_outputs/S7_Gephi.gexf)**).
+2. Open Gephi or **Gephi Lite**.
 3. Import `snc_outputs/S7_Gephi.gexf`.
 4. Apply the following visualization settings.
 
